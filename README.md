@@ -1,4 +1,3 @@
-
 # Hi, I'm Nikhil Pratap! 👋
 
 ### 🎓 M.Sc. Data Science Student | Aspiring AI Engineer
@@ -112,6 +111,16 @@ Welcome to my GitHub profile! I'm passionate about Data Science, Artificial Inte
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nikhilpratap122&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilpratap122&layout=compact&theme=tokyonight)
+
+---
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nikhilpratap122/nikhilpratap122/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nikhilpratap122/nikhilpratap122/output/github-snake.svg" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/nikhilpratap122/nikhilpratap122/output/github-snake.svg" />
+</picture>
 
 ---
 
