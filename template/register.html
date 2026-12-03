@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}{% if is_edit %}Edit Student{% else %}Register Page{% endif %}{% endblock %}
+{% block content %}
+
+<div class="card">
+    <h1>{% if is_edit %}Edit Student{% else %}Registration Form{% endif %}</h1>
+
+    <form method="post">
+        {% csrf_token %}
+        {% for field in form %}
+            <div class="form-group">
+                <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+                {{ field }}
+                {% for error in field.errors %}
+                    <p class="error-text">{{ error }}</p>
+                {% endfor %}
+            </div>
+        {% endfor %}
+        <div class="form-actions">
+            <button type="submit" class="btn btn-primary">
+                {% if is_edit %}Update Student{% else %}Submit{% endif %}
+            </button>
+            {% if is_edit %}
+                <a href="{% url 'student_list' %}" class="btn btn-secondary">Cancel</a>
+            {% endif %}
+        </div>
+    </form>
+</div>
+
+{% endblock %}

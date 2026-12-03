@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Home Page{% endblock %}
+{% block content %}
+
+<div class="card hero">
+    <h1>Welcome to the Registration Portal</h1>
+    <p>Register students and manage records stored in MongoDB.</p>
+    <div class="form-actions">
+        <a href="{% url 'register' %}" class="btn btn-primary">Register Here</a>
+        <a href="{% url 'student_list' %}" class="btn btn-secondary">View Students</a>
+    </div>
+</div>
+
+{% endblock %}
