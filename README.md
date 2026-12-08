@@ -1,131 +1,101 @@
-# Hi, I'm Nikhil Pratap! 👋
+I want you to recreate my GitHub Profile README exactly like the GitHub profile shown in my reference screenshots.
 
-### 🎓 M.Sc. Data Science Student | Aspiring AI Engineer
+Do not create a completely different design. Follow the same layout, section order, dark theme, colors, spacing, badges, tables, and GitHub statistics arrangement.
 
-Welcome to my GitHub profile! I'm passionate about Data Science, Artificial Intelligence, and Machine Learning. I enjoy learning new technologies, solving problems, and building my technical skills.
+**My details:**
+- Name: Nikhil Pratap
+- GitHub username: nikhilpratap122
+- LinkedIn: https://www.linkedin.com/in/nikhil-pratap-b3171a438/
+- Education: M.Sc. Data Science, REVA University, Bengaluru
+- Career: Aspiring AI Engineer
 
----
+### EXACT DESIGN TO RECREATE
 
-## 👨‍💻 About Me
+**1. Header**
+- Dark GitHub background.
+- Wide blue gradient rectangular banner.
+- My name in large bold centered text.
+- Subtitle: Data Science | Machine Learning | AI Engineer.
 
-- 🎓 Pursuing **M.Sc. Data Science** at REVA University, Bengaluru.
-- 🎓 Completed **Bachelor of Computer Applications (BCA)**.
-- 🤖 Aspiring **AI Engineer** with a strong interest in Artificial Intelligence and Machine Learning.
-- 💻 Interested in Python programming, Data Science, and building AI-powered applications.
-- 📚 Continuously improving my programming, analytical, and problem-solving skills.
-- 🌱 Currently exploring Machine Learning, Deep Learning, and AI Engineering.
-- 🎯 My goal is to become a successful AI Engineer and build an international career.
-- 🚀 I believe in continuous learning, consistency, and practical experience.
+**2. Introduction**
+- Centered greeting: Hi, I'm Nikhil Pratap 👋
+- Short professional introduction.
+- Social media badges underneath.
+- Horizontal separator.
 
----
+**3. About Me**
+- Section heading with ⚡ emoji.
+- 4–5 bullet points.
+- Small, clean text.
+- Horizontal separator.
 
-## 🛠️ Technical Skills
+**4. Tech Stack**
+Use the same compact badge arrangement as the reference:
+- Programming Languages
+- Data Analysis & Machine Learning
+- Frameworks & Libraries
+- Web Development & Databases
+- Tools & Platforms
 
-### 💻 Programming Languages
+Use colorful Shields.io badges.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
+**5. Featured Projects**
+Create a bordered table with two columns:
+- Project
+- What I built / Technologies used
 
-### 📚 Python Libraries
+Include my actual GitHub projects:
+- Smart Farmer Portal
+- Django Student Registration Portal
+- Data Analysis Projects
+- Machine Learning Projects
 
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-</p>
+Fetch actual repository details. Never invent project information.
 
-### 🤖 Machine Learning & AI
+**6. GitHub Statistics**
+Recreate the reference layout with:
+- GitHub stats card on the left.
+- Most Used Languages card on the right.
+- GitHub contribution activity graph.
+- GitHub activity streak section.
 
-<p>
-  <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-Learning-blue?style=for-the-badge" />
-</p>
+**7. GitHub Activity Streak**
+Display three horizontally arranged statistics:
+- Total Contributions
+- Current Streak
+- Longest Streak
 
-### 📊 Data Analysis & Visualization
+**8. Contribution Snake**
+- Add the contribution snake animation.
+- Use GitHub Actions to generate it automatically.
+- Include both dark and light theme support if available.
 
-<p>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-</p>
+**9. Connect With Me**
+Add compact LinkedIn, GitHub and other relevant social badges.
 
-### 🗄️ Database
+### DESIGN RULES
+- Exact dark theme appearance like the screenshots.
+- Blue gradient name banner.
+- Thin grey horizontal dividers.
+- Compact layout.
+- Centered section headings.
+- Small professional fonts.
+- Tables with subtle borders.
+- Blue links and colorful technology badges.
+- No oversized cards.
+- No unnecessary animations.
+- Keep the entire profile clean and organized.
 
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
+### IMPLEMENTATION
+1. Inspect my existing GitHub profile and repositories.
+2. Create a complete README.md.
+3. Create the GitHub Actions workflow for the contribution snake.
+4. Use working GitHub statistics services.
+5. Verify all links and images.
+6. Do not change or delete existing repositories.
+7. Do not fabricate achievements, statistics or skills.
+8. Keep the code beginner-friendly and easy to maintain.
 
-### 🌐 Web Development
+**FINAL REQUIREMENT:**
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-</p>
-
-### ⚙️ Tools & Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
-
----
-
-## 🌱 Currently Learning
-
-- Advanced Python Programming
-- Data Structures and Algorithms (DSA)
-- Machine Learning
-- Deep Learning
-- Artificial Intelligence
-- Django Development
-
----
-
-## 🎯 Career Goals
-
-- Become a skilled AI Engineer.
-- Build real-world AI and Machine Learning applications.
-- Develop strong problem-solving and programming skills.
-- Work with leading technology companies internationally.
-- Continuously learn and grow in Artificial Intelligence.
-
----
-
-## 🤝 Connect With Me
-
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/nikhil-pratap-b3171a438/)
-- **GitHub:** [nikhilpratap122](https://github.com/nikhilpratap122)
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nikhilpratap122&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilpratap122&layout=compact&theme=tokyonight)
-
----
-
-## 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nikhilpratap122/nikhilpratap122/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nikhilpratap122/nikhilpratap122/output/github-snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/nikhilpratap122/nikhilpratap122/output/github-snake.svg" />
-</picture>
-
----
-
-### 💬 Quote I Believe In
-
-"Great things take time. Stay consistent, keep learning, and never stop improving."
-
-⭐ Thanks for visiting my profile!
+I want the final result to look almost identical to my reference screenshots, including the section arrangement and visual style. Do not just explain how to make it. Generate the actual files ready to upload to my GitHub profile repository.
