@@ -82,23 +82,30 @@
 
 
 
+
+---
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nikhilpratap122&theme=github_dark" width="100%" alt="GitHub Profile Summary"/>
+<table>
+<tr>
+<td width="50%">
+<img src="./profile-summary-card-output/github_dark/3-stats.svg" width="100%" alt="Nikhil's GitHub Stats"/>
+</td>
+<td width="50%">
+<img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="100%" alt="Most Used Languages"/>
+</td>
+</tr>
+</table>
 
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nikhilpratap122&theme=github_dark" width="49%" alt="Languages by Repository"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nikhilpratap122&theme=github_dark" width="49%" alt="GitHub Stats"/>
+<p><i>My GitHub statistics and most-used programming languages.</i></p>
 
 </div>
 
 ---
+
 
 
 
