@@ -81,26 +81,25 @@
 ---
 
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=nikhilpratap122&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilpratap122&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nikhilpratap122&theme=github_dark" width="100%" alt="GitHub Profile Summary"/>
 
 </div>
 
 <div align="center">
 
-*My coding activity and most-used programming languages.*
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nikhilpratap122&theme=github_dark" width="49%" alt="Languages by Repository"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nikhilpratap122&theme=github_dark" width="49%" alt="GitHub Stats"/>
 
 </div>
 
 ---
 
-
----
 
 
 ## 📈 GitHub Contribution Activity
