@@ -119,14 +119,15 @@
 
 
 
-## 🐍 GitHub Contribution Snake
+
+## 📊 GitHub Statistics
 
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/nikhilpratap122/nikhilpratap122/output/github-snake-dark.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
+
+<img src="https://github-readme-stats.vercel.app/api?username=nikhilpratap122&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilpratap122&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+
 </div>
 
 ---
