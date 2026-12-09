@@ -90,19 +90,11 @@
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%">
-<img src="./profile/stats.svg" width="100%" alt="Nikhil's GitHub Stats"/>
-</td>
-<td width="50%">
-<img src="./profile/top-langs.svg" width="100%" alt="Most Used Languages"/>
-</td>
-</tr>
-</table>
+<img src="./profile/stats.svg" width="49%" alt="GitHub Statistics"/>
+
+<img src="./profile/top-langs.svg" width="49%" alt="Most Used Languages"/>
 
 </div>
-
 
 ---
 
