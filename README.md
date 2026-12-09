@@ -1,9 +1,11 @@
 
 <!-- PROFILE HEADER -->
+
 <div align="center">
 
-# Nikhil Pratap
-### Aspiring AI Engineer | Data Science | Machine Learning
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Nikhil+Pratap;Aspiring+AI+Engineer" />
+
+</div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Aspiring+AI+Engineer;Machine+Learning+Enthusiast;Building+AI+Projects;Always+Learning+New+Technologies" />
 
@@ -113,12 +115,15 @@
 
 ---
 
+
 ## 🐍 GitHub Contribution Snake
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/nikhilpratap122/nikhilpratap122/output/github-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
-
+  <img
+    src="https://raw.githubusercontent.com/nikhilpratap122/nikhilpratap122/output/github-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
 </div>
 
 ---
