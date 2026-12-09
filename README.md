@@ -80,27 +80,45 @@
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=nikhilpratap122&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=nikhilpratap122&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilpratap122&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilpratap122&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
+
+</div>
+
+<div align="center">
+
+*My coding activity and most-used programming languages.*
 
 </div>
 
 ---
+
+
+---
+
 
 ## 📈 GitHub Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nikhilpratap122&theme=github-compact&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nikhilpratap122&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity"/>
+
+</div>
+
+<div align="center">
+
+*Consistency is the key to becoming a better developer.*
 
 </div>
 
 ---
+
 
 
 ## 🐍 GitHub Contribution Snake
